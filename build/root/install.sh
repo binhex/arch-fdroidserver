@@ -63,7 +63,7 @@ aur.sh --aur-package "${aur_packages}"
 # python packages
 ####
 
-python.sh --create-virtualenv 'yes' --create-pyenv 'yes' --pyenv-version '3.12' --pip-packages 'fdroidserver'
+python.sh --create-virtualenv 'yes' --create-pyenv 'yes' --pyenv-version '3.14' --pip-packages 'fdroidserver'
 
 # container perms
 ####
